@@ -14,7 +14,7 @@ M.Sc. Applied Data Science & AI (SRH University Hamburg, 2025–2027) · SAP S/4
 
 </div>
 
-> **Looking for:** Working Student · Internship · Master's Thesis in data science, AI, data analytics or supply chain analytics (Hamburg or remote)
+> **Looking for:** Internship (full-time, from January 2027) · Working Student · Master's Thesis in data science, AI, data analytics or supply chain analytics. Based in Hamburg, open to relocating anywhere in Germany.
 
 ## What I bring
 
@@ -84,7 +84,7 @@ End-to-end pipeline on a real e-commerce dataset: raw load, cleaning, star schem
 |---|---|
 | **Analysis** | Python, SQL, Pandas, NumPy, scikit-learn, XGBoost |
 | **LLMs & GenAI** | RAG, hybrid search (BM25 + embeddings), cross-encoder reranking, Ollama, LLM evaluation |
-| **Data & BI** | DuckDB, MySQL, MongoDB, Streamlit, Plotly, Excel |
+| **Data & BI** | DuckDB, MySQL, MongoDB, Power BI, Tableau, Streamlit, Plotly, Excel |
 | **Engineering** | Git, GitHub Actions (CI), pytest, Docker, Flask |
 | **SAP & supply chain** | SAP S/4HANA MM, Procure-to-Pay, process mining, demand forecasting, AnyLogistix |
 | **Languages** | English (professional), German (A2, improving), Hindi (professional), Telugu (native) |
